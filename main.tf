@@ -1,8 +1,8 @@
 terraform {
   cloud {
-    organization = "jalantechnologies"
+    organization = "foundation-tf"
     workspaces {
-      name = "platform-do-cluster-tf"
+      name = "foundation-do-cluster-tf"
     }
   }
 }
